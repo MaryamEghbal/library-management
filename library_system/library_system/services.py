@@ -12,7 +12,8 @@ from models import (
 class FineCalculator:
     DAILY_OVERDUE_FEE = 1.50
     FACULTY_OVERDUE_DISCOUNT = 0.50
-    GRACE_PERIOD_DAYS = 2
+    # Updated fine policy
+    GRACE_PERIOD_DAYS = 1
 
     @classmethod
     def calculate_overdue_fine(cls, loan: LoanRecord, member: LibraryMember, return_date: date) -> float:
