@@ -7,6 +7,7 @@ import uuid
 class AcademicTier(Enum):
     UNDERGRADUATE = "undergraduate"
     POSTGRADUATE = "postgraduate"
+    RESEARCH_FELLOW = "research_fellow"
     FACULTY = "faculty"
 
 class BookCopyStatus(Enum):
@@ -43,6 +44,8 @@ class LibraryMember:
             return 3
         elif self.tier == AcademicTier.POSTGRADUATE:
             return 6
+        elif self.tier == AcademicTier.RESEARCH_FELLOW:
+            return 8
         return 12
 
     @property
